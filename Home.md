@@ -1,6 +1,6 @@
 Implementações (Com Explicações e Comentários) de Design Patterns.
 
-Tecnologia utilizada: C# (Dot Net Core).
+Tecnologia utilizada: C# (Dot Net Core - Versão 2.2.0).
 
 Design Patterns:
 
